@@ -28,8 +28,7 @@ An English SMS classifier using text normalization, TF-IDF, Multinomial Naive Ba
 
 ## Google Colab
 
-[Open the project in Google Colab](https://colab.research.google.com/github/irawanCS/CS432-SMS-Spam-Detection/blob/main/SMS_Spam_Detection.ipynb)
-
+[Open the project in Google Colab](https://colab.research.google.com/drive/1O_Hdf_7Nymw3qvdKXEyjxtTnWmZUT-Mq?usp=sharing)
 Use Runtime → Run all on CPU. The first cell checks the dataset and preprocessing file against a fixed project revision. Use the SMS detector in Part 5. No Drive mount is needed.
 
 ## Local setup
