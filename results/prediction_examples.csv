@@ -1,0 +1,9 @@
+Row,Actual,Prediction
+3616,Ham,Ham
+1388,Ham,Ham
+1893,Spam,Spam
+4563,Spam,Spam
+3173,Spam,Ham
+2967,Spam,Ham
+1199,Ham,Spam
+3594,Ham,Spam
